@@ -1,6 +1,7 @@
 ecdsa==0.19.0
-streamlit==1.35.0
+streamlit==1.45.1
 plotly==5.22.0
 graphviz==0.20.3
 pytest==8.2.0
 reportlab==4.2.0
+pillow==11.2.1
